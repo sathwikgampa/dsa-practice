@@ -1,6 +1,6 @@
 package BitManipulation;
 
-public class IthBit {
+public class GetITHBit {
     public static int GetIthBit(int n , int i){
         int bitMask = 1<<i ;
         if((n & bitMask) == 0){
