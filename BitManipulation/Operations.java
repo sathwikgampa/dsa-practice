@@ -21,9 +21,22 @@ public class Operations {
         return n & bitMask;
     }
 
+    public static int updateIthBit(int n , int i , int newBit){
+        // if(newBit == 0){
+        //     return ClearIthBit(n, i);
+        // }else{
+        //     return SetIthBit(n, i);
+        // }
+
+         n = ClearIthBit(n, i);
+        int bitmask = newBit<<i;
+        return n | bitmask;
+    }
+
     public static void main(String[] args) {
         System.out.println(SetIthBit(10, 2));
         System.out.println(GetIthBit(10, 2));
         System.out.println(ClearIthBit(10, 1));
+        System.out.println(updateIthBit(10, 2, 1));
     }
 }
