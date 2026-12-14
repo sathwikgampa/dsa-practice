@@ -37,11 +37,19 @@ public class Operations {
         return n & bitMask;
     }
 
+    public static int ClearIBitsInRange(int n , int i , int j){
+        int a = ((~0)<<j+1);
+        int b = (1<<i) - 1;
+        int bitMask = a|b;
+        return n & bitMask;
+    }
+
     public static void main(String[] args) {
-        System.out.println(SetIthBit(10, 2));
-        System.out.println(GetIthBit(10, 2));
-        System.out.println(ClearIthBit(10, 1));
-        System.out.println(updateIthBit(10, 2, 1));
-        System.out.println(ClearLastIthBits(15, 2));
+        // System.out.println(SetIthBit(10, 2));
+        // System.out.println(GetIthBit(10, 2));
+        // System.out.println(ClearIthBit(10, 1));
+        // System.out.println(updateIthBit(10, 2, 1));
+        // System.out.println(ClearLastIthBits(15, 2));
+        System.out.println(ClearIBitsInRange(10, 2, 4));
     }
 }
