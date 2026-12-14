@@ -32,11 +32,16 @@ public class Operations {
         int bitmask = newBit<<i;
         return n | bitmask;
     }
+    public static int ClearLastIthBits(int n , int i){
+        int bitMask = ((~0)<<i); // it can be ~0 or either directly -1 
+        return n & bitMask;
+    }
 
     public static void main(String[] args) {
         System.out.println(SetIthBit(10, 2));
         System.out.println(GetIthBit(10, 2));
         System.out.println(ClearIthBit(10, 1));
         System.out.println(updateIthBit(10, 2, 1));
+        System.out.println(ClearLastIthBits(15, 2));
     }
 }
