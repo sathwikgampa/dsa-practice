@@ -20,8 +20,7 @@ public class RecursionBasics {
         System.out.print(n+" ");
     }
     public static void main(String[] args) {
-        int n = 10;
-        //PrintDec(n);
+        PrintDec(10);
         PrintInc(5);
     }
 }
